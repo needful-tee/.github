@@ -1,4 +1,4 @@
-# 👋&nbsp; Welcome! 🧋☕ 🫖
+# 👋&nbsp; Welcome to Needful Tee! 🧋☕ 🫖
 
 ## [Purrr (Pull Request Review Reminder)](https://needful-tee.github.io/purrr/)
 
