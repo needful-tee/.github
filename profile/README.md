@@ -6,7 +6,7 @@
 [![Code Wiki](https://img.shields.io/badge/Gemini-code_wiki-007d9c?logo=googlegemini)](https://codewiki.google/github.com/needful-tee/purrr)
 -->
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/needful-tee/purrr)
-[![Go Reference](https://pkg.go.dev/badge/needful-tee/purrr.svg)](https://pkg.go.dev/needful-tee/purrr)
+[![Go Reference](https://pkg.go.dev/badge/needful-t.ee/purrr.svg)](https://pkg.go.dev/needful-t.ee/purrr)
 [![Codecov](https://codecov.io/gh/needful-tee/purrr/graph/badge.svg?token=OQG3ZP9HV0)](https://codecov.io/gh/needful-tee/purrr)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/14316/badge)](https://www.bestpractices.dev/projects/14316)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/needful-tee/purrr/badge)](https://scorecard.dev/viewer/?uri=github.com/needful-tee/purrr)
@@ -22,7 +22,7 @@ It automatically manages a dedicated channel for each pull/merge request, mirror
 [![Code Wiki](https://img.shields.io/badge/Gemini-code_wiki-007d9c?logo=googlegemini)](https://codewiki.google/github.com/needful-tee/versipellis)
 -->
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/needful-tee/versipellis)
-[![Go Reference](https://pkg.go.dev/badge/needful-tee/versipellis.svg)](https://pkg.go.dev/needful-tee/versipellis)
+[![Go Reference](https://pkg.go.dev/badge/needful-t.ee/versipellis.svg)](https://pkg.go.dev/needful-t.ee/versipellis)
 [![Codecov](https://codecov.io/gh/needful-tee/versipellis/graph/badge.svg?token=OQG3ZP9HV0)](https://codecov.io/gh/needful-tee/versipellis)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/14316/badge)](https://www.bestpractices.dev/projects/14316)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/needful-tee/versipellis/badge)](https://scorecard.dev/viewer/?uri=github.com/needful-tee/versipellis)
