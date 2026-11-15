@@ -1,4 +1,4 @@
-# Needful Tea Code of Conduct
+# Needful Tee Code of Conduct
 
 ## Our Pledge
 
