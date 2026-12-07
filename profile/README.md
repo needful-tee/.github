@@ -10,7 +10,7 @@
 [![Codecov](https://codecov.io/gh/needful-tee/expeditor/graph/badge.svg?token=bwuHvZSWkc)](https://codecov.io/gh/needful-tee/expeditor)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17541/badge)](https://www.bestpractices.dev/projects/17541)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/needful-tee/expeditor/badge)](https://scorecard.dev/viewer/?uri=github.com/needful-tee/expeditor)
-[![SLSA 3](https://slsa.dev/images/gh-badge-level3.svg)](https://slsa.dev)
+[![SLSA 3](https://slsa.dev/images/gh-badge-level3.svg)](https://github.com/needful-tee/expeditor/attestations)
 
 Expeditor (`expo`) unifies your Source Code Management (SCM), instant messaging, and AI platforms to accelerate code reviews and shorten time-to-merge.
 
@@ -30,7 +30,7 @@ Built to adapt to any scale, `expo` handles both high-volume/low-risk and low-vo
 [![Codecov](https://codecov.io/gh/needful-tee/versipellis/graph/badge.svg?token=9kJ6rPfqMS)](https://codecov.io/gh/needful-tee/versipellis)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/14316/badge)](https://www.bestpractices.dev/projects/14316)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/needful-tee/versipellis/badge)](https://scorecard.dev/viewer/?uri=github.com/needful-tee/versipellis)
-[![SLSA 3](https://slsa.dev/images/gh-badge-level3.svg)](https://slsa.dev)
+[![SLSA 3](https://slsa.dev/images/gh-badge-level3.svg)](https://github.com/needful-tee/versipellis/attestations)
 
 Versipellis (`versi`) is a versatile, scalable tool for transferring and transforming data reliably across services, networks, protocols and formats, without altering the data itself.
 
