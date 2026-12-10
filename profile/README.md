@@ -32,6 +32,6 @@ Built to adapt to any scale, `expo` handles both high-volume/low-risk and low-vo
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/needful-tee/versipellis/badge)](https://scorecard.dev/viewer/?uri=github.com/needful-tee/versipellis)
 [![SLSA 3](https://slsa.dev/images/gh-badge-level3.svg)](https://github.com/needful-tee/versipellis/attestations)
 
-Versipellis (`versi`) is a versatile, scalable tool for transferring and transforming data reliably across services, networks, protocols and formats, without altering the data itself.
+Versipellis (`versi`) is a versatile, scalable tool for transferring and transforming data reliably across services, networks, protocols, and formats - without altering the data itself.
 
 It is an easy-to-use adapter and conduit around data pipelines, sources, and sinks. It can move and restructure data of any shape or size, with adjustable security in transit and at rest - while maintaining strong safeguards against corruption and loss, or latency and crashes under heavy load.
